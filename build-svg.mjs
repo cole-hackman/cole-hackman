@@ -2,7 +2,7 @@
 // Inspired by https://github.com/jasonlong/jasonlong
 //
 // Run with `node build-svg.mjs` (Node 18+, no dependencies).
-// A GitHub Action re-runs this daily so the weekday stays fresh.
+// A GitHub Action re-runs this when the script changes.
 
 import { writeFileSync } from 'node:fs'
 
@@ -18,7 +18,7 @@ const MESSAGES = [
   { text: 'Hi, I’m Cole' },
   { text: 'I’m a computer science student at Cal Poly SLO, concentrating in AI and machine learning.' },
   { text: 'I like building software that pairs technical depth with real-world impact. My projects are below.' },
-  { text: 'Have a great {weekday}!' },
+  { text: 'Have a great day!' },
 ]
 
 // ---------------------------------------------------------------------------

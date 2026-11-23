@@ -1,8 +1,6 @@
 <a href="https://www.colehackman.com">
-  <img src="https://raw.githubusercontent.com/cole-hackman/cole-hackman/main/chat/d8655177d7a5.svg" alt="Hi, I'm Cole! I'm a computer science student at Cal Poly SLO, concentrating in AI and machine learning. I like building software that pairs technical depth with real-world impact." />
+  <img src="https://raw.githubusercontent.com/cole-hackman/cole-hackman/main/chat/4c23b49b4368.svg" alt="Hi, I'm Cole! I'm a computer science student at Cal Poly SLO, concentrating in AI and machine learning. I like building software that pairs technical depth with real-world impact." />
 </a>
-
-<img src="https://raw.githubusercontent.com/cole-hackman/cole-hackman/main/activity/1af1928bc3a4.svg" alt="My GitHub contributions over the last year" />
 
 ---
 
