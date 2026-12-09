@@ -1,4 +1,4 @@
-<a href="https://www.colehackman.com">
+<a href="https://www.colehackman.com/?ref=github">
   <img src="https://raw.githubusercontent.com/cole-hackman/cole-hackman/main/chat/4c23b49b4368.svg" alt="Hi, I'm Cole! I'm a computer science student at Cal Poly SLO, concentrating in AI and machine learning. I like building software that pairs technical depth with real-world impact." />
 </a>
 
@@ -15,4 +15,4 @@ I also build PolyEats, a campus dining planner for Cal Poly students (SwiftUI, R
 
 ## Contact
 
-[Portfolio](https://www.colehackman.com) · [LinkedIn](https://linkedin.com/in/colehackman) · [Email](mailto:hackman@calpoly.edu)
+[Portfolio](https://www.colehackman.com/?ref=github) · [LinkedIn](https://linkedin.com/in/colehackman) · [Email](mailto:hackman@calpoly.edu)
